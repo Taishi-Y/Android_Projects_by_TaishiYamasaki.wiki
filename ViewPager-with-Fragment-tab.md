@@ -1,7 +1,8 @@
 ## ViewPager with Fragment tab
 
 This is a using ViewPager and Fragment sample project!:)
-![ViewPager with Fragment](https://github.com/Taishi-Y/AndroidSampleProjects_by_TaishiYamasaki/blob/master/images/ViewPagerwithFragment.png)
+
+<img src="https://github.com/Taishi-Y/AndroidSampleProjects_by_TaishiYamasaki/blob/master/images/ViewPagerwithFragment.png" width="320">
 
 activity_main.xml
 ```xml
