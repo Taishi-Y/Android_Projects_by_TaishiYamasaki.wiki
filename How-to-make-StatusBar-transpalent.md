@@ -51,4 +51,5 @@ Manifest
 ```xml
 <activity  
     android:name=".SplashActivity"  
-    android:theme="@style/Theme.AppTheme.TranslucentStatusBar" />  ```
+    android:theme="@style/Theme.AppTheme.TranslucentStatusBar" />  
+```
